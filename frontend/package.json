@@ -22,7 +22,7 @@
     "react-dom": "^19.2.0",
     "react-dropzone": "^15.0.0",
     "react-helmet-async": "^2.0.5",
-    "react-i18next": "^16.5.4",
+    "react-i18next": "^16.6.2",
     "react-router-dom": "^6.30.3",
     "react-share": "^5.2.2",
     "tailwind-merge": "^3.5.0"
